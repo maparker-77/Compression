@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Compresser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|solutionrelative:CustomFileHandler\\Compresser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|solutionrelative:CustomFileHandler\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Decompresser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|solutionrelative:CustomFileHandler\\Decompresser.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\FileHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|solutionrelative:CustomFileHandler\\FileHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Compresser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|solutionrelative:CustomFileHandler\\Compresser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Decompresser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|solutionrelative:CustomFileHandler\\Decompresser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\FileHandler.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D435A0E-CFF3-4166-BC23-7634149C4964}|CustomFileHandler\\CustomFileHandler.vcxproj|solutionrelative:CustomFileHandler\\FileHandler.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Compresser.cpp",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Compresser.cpp",
+              "RelativeDocumentMoniker": "CustomFileHandler\\Compresser.cpp",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Compresser.cpp",
+              "RelativeToolTip": "CustomFileHandler\\Compresser.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-26T20:48:01.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Compresser.h",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Compresser.h",
+              "RelativeDocumentMoniker": "CustomFileHandler\\Compresser.h",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Compresser.h",
+              "RelativeToolTip": "CustomFileHandler\\Compresser.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-26T20:42:41.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Decompresser.cpp",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Decompresser.cpp",
+              "RelativeDocumentMoniker": "CustomFileHandler\\Decompresser.cpp",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Decompresser.cpp",
+              "RelativeToolTip": "CustomFileHandler\\Decompresser.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-26T00:45:59.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Decompresser.h",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Decompresser.h",
+              "RelativeDocumentMoniker": "CustomFileHandler\\Decompresser.h",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Decompresser.h",
+              "RelativeToolTip": "CustomFileHandler\\Decompresser.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-26T00:42:49.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileHandler.cpp",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\FileHandler.cpp",
+              "RelativeDocumentMoniker": "CustomFileHandler\\FileHandler.cpp",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\FileHandler.cpp",
+              "RelativeToolTip": "CustomFileHandler\\FileHandler.cpp",
+              "ViewState": "AgIAAB0AAAAAAAAAAAArwCoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-08-06T19:25:48.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileHandler.h",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\FileHandler.h",
+              "RelativeDocumentMoniker": "CustomFileHandler\\FileHandler.h",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\FileHandler.h",
+              "RelativeToolTip": "CustomFileHandler\\FileHandler.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-08-06T19:18:30.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Main.cpp",
+              "RelativeDocumentMoniker": "CustomFileHandler\\Main.cpp",
+              "ToolTip": "C:\\Users\\Matthew\\source\\repos\\CustomFileHandler\\CustomFileHandler\\Main.cpp",
+              "RelativeToolTip": "CustomFileHandler\\Main.cpp",
+              "ViewState": "AgIAACoAAAAAAAAAAAAkwEEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-08-06T19:18:01.005Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
